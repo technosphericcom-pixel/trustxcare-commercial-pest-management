@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 580" width="1000" height="580">
+  <rect width="1000" height="580" fill="#f7faf8"/>
+  <rect width="1000" height="96" fill="#0c502b"/>
+  <text x="48" y="42" fill="#8be0aa" font-family="system-ui, sans-serif" font-size="13" font-weight="700" letter-spacing="2">HOUSING SOCIETY &amp; FACILITY GUIDE</text>
+  <text x="48" y="74" fill="#ffffff" font-family="system-ui, sans-serif" font-size="27" font-weight="800">Integrated Pest Management (IPM) Priority Pyramid</text>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <polygon points="500,130 390,220 610,220" fill="#b45309"/>
+    <text x="500" y="192" fill="#ffffff" font-size="14" font-weight="800">4. Targeted Chemical</text>
+    <text x="500" y="210" fill="#fef3c7" font-size="11">Last resort • label-compliant</text>
+
+    <polygon points="376,232 624,232 688,312 312,312" fill="#176b45"/>
+    <text x="500" y="272" fill="#ffffff" font-size="16" font-weight="800">3. Mechanical &amp; Physical Controls</text>
+    <text x="500" y="294" fill="#d1fae5" font-size="12">Traps, steam heat, bird netting, tamper-resistant monitors</text>
+
+    <polygon points="298,324 702,324 766,404 234,404" fill="#0f5c3a"/>
+    <text x="500" y="364" fill="#ffffff" font-size="16" font-weight="800">2. Sanitation &amp; Habitat Modification</text>
+    <text x="500" y="386" fill="#d1fae5" font-size="12">Dry floors, sealed food waste, weekly drain scrubbing, clutter removal</text>
+
+    <polygon points="220,416 780,416 844,496 156,496" fill="#0c502b"/>
+    <text x="500" y="456" fill="#ffffff" font-size="17" font-weight="800">1. Inspection, Identification &amp; Structural Exclusion</text>
+    <text x="500" y="478" fill="#8be0aa" font-size="12">Species ID, moisture checks, sealing pipe gaps, mesh screens &amp; door sweeps</text>
+  </g>
+  <rect x="0" y="518" width="1000" height="62" fill="#e8f2ec"/>
+  <text x="48" y="546" fill="#0c502b" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Preventive layers come first — reducing recurring infestations and unnecessary broad-spectrum spraying.</text>
+  <text x="48" y="564" fill="#4f6458" font-family="system-ui, sans-serif" font-size="12">TrustXcare • https://trustxcare.in/pest-control-services/integrated-pest-management</text>
+</svg>

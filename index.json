@@ -1,0 +1,218 @@
+{
+  "repository": "trustxcare-commercial-pest-management",
+  "title": "TrustXcare Commercial & Institutional Pest Management Guides",
+  "description": "Structured IPM playbooks for restaurants, cloud kitchens, offices, warehouses, hotels, schools, clinics, and RWA housing societies in India.",
+  "masterLibrary": "https://github.com/technosphericcom-pixel/trustxcare-pest-control-guides",
+  "publisher": {
+    "name": "TrustXcare",
+    "formerName": "Natural Resource Pest Control",
+    "url": "https://trustxcare.in",
+    "foundingYear": "2010",
+    "areaServed": [
+      "Delhi",
+      "Gurugram",
+      "Noida",
+      "Greater Noida",
+      "Ghaziabad",
+      "Faridabad"
+    ],
+    "email": "support@trustxcare.in"
+  },
+  "articleCount": 7,
+  "totalWords": 4551,
+  "infographicCount": 2,
+  "articles": [
+    {
+      "id": "art-05",
+      "order": 1,
+      "file": "articles/05-why-restaurants-need-fssai-pest-management.md",
+      "title": "Why Restaurants and Cloud Kitchens Need Structured Pest Management",
+      "slug": "why-restaurants-need-fssai-pest-management",
+      "target_keyword": "restaurant pest management India",
+      "secondary_keywords": [
+        "FSSAI Schedule 4 pest control",
+        "cloud kitchen hygiene log",
+        "commercial kitchen IPM"
+      ],
+      "search_intent": "commercial",
+      "canonical_url": "https://trustxcare.in/guides/commercial-fssai-pest-compliance",
+      "excerpt": "How eateries and cloud kitchens align daily housekeeping, vendor logbooks, and non-spray IPM practices with FSSAI Schedule 4 food-hygiene expectations.",
+      "word_count": 777,
+      "faq_count": 4,
+      "infographic": "assets/infographics/ipm-priority-pyramid.svg",
+      "external_citations": [
+        {
+          "label": "FSSAI Official Portal",
+          "url": "https://fssai.gov.in/",
+          "purpose": "Food Safety and Standards Schedule 4 hygiene framework"
+        }
+      ]
+    },
+    {
+      "id": "art-06",
+      "order": 2,
+      "file": "articles/06-pest-control-for-offices-and-commercial-buildings.md",
+      "title": "Pest Control for Offices and Commercial Buildings: A Facility Manager's Guide",
+      "slug": "pest-control-for-offices-and-commercial-buildings",
+      "target_keyword": "office pest control Delhi NCR",
+      "secondary_keywords": [
+        "commercial building IPM",
+        "office pantry cockroach control",
+        "false ceiling rodent risk"
+      ],
+      "search_intent": "commercial",
+      "canonical_url": "https://trustxcare.in/blog/pest-control-for-offices",
+      "excerpt": "Offices rarely look messy, yet pantries, server rooms, raised floors, and basements hide pests that damage cabling and distract staff.",
+      "word_count": 713,
+      "faq_count": 4,
+      "infographic": "assets/infographics/ipm-priority-pyramid.svg",
+      "external_citations": [
+        {
+          "label": "CIB&RC Official Portal",
+          "url": "https://cibrc.gov.in/",
+          "purpose": "Registered low-odor indoor formulations"
+        }
+      ]
+    },
+    {
+      "id": "art-07",
+      "order": 3,
+      "file": "articles/07-warehouse-and-industrial-pest-management.md",
+      "title": "Warehouse and Industrial Pest Management: Protecting Stock and Audits",
+      "slug": "warehouse-and-industrial-pest-management",
+      "target_keyword": "warehouse pest management India",
+      "secondary_keywords": [
+        "industrial rodent proofing",
+        "FIFO storage pest prevention",
+        "stored product insects"
+      ],
+      "search_intent": "commercial",
+      "canonical_url": "https://trustxcare.in/blog/pest-control-for-warehouses",
+      "excerpt": "How logistics hubs, FMCG godowns, and manufacturing units combine structural exclusion, pallet spacing, bait-station mapping, and trend logs.",
+      "word_count": 726,
+      "faq_count": 4,
+      "infographic": "assets/infographics/ipm-priority-pyramid.svg",
+      "external_citations": [
+        {
+          "label": "DPPQS Plant Quarantine / ISPM-15",
+          "url": "https://ppqs.gov.in/",
+          "purpose": "Official Indian phytosanitary and wood-packaging guidance"
+        }
+      ]
+    },
+    {
+      "id": "art-13",
+      "order": 4,
+      "file": "articles/13-pest-management-for-housing-societies-rwa-guide.md",
+      "title": "Pest Management for Housing Societies: An RWA Committee Playbook",
+      "slug": "pest-management-for-housing-societies-rwa-guide",
+      "target_keyword": "pest management for housing societies",
+      "secondary_keywords": [
+        "RWA pest control tender checklist",
+        "apartment shaft cockroach control",
+        "society mosquito control"
+      ],
+      "search_intent": "commercial",
+      "canonical_url": "https://trustxcare.in/guides/society-rwa-pest-control-tender-checklist",
+      "excerpt": "Why treating only common corridors misses vertical infestation shafts — and how RWA committees evaluate annual vendors fairly using technical checklists.",
+      "word_count": 719,
+      "faq_count": 4,
+      "infographic": "assets/infographics/ncr-seasonal-pest-calendar.svg",
+      "external_citations": [
+        {
+          "label": "NCVBDC Urban Vector Control",
+          "url": "https://ncvbdc.mohfw.gov.in/",
+          "purpose": "Community mosquito prevention principles"
+        },
+        {
+          "label": "CIB&RC Portal",
+          "url": "https://cibrc.gov.in/",
+          "purpose": "Formulation registration compliance"
+        }
+      ]
+    },
+    {
+      "id": "art-17",
+      "order": 5,
+      "file": "articles/17-pest-control-hotels-and-hospitality-sop.md",
+      "title": "Pest Control for Hotels and Hospitality: A Practical Housekeeping SOP",
+      "slug": "pest-control-hotels-and-hospitality-sop",
+      "target_keyword": "pest control for hotels India",
+      "secondary_keywords": [
+        "hotel bed bug inspection SOP",
+        "hospitality IPM India",
+        "banquet kitchen pest hygiene"
+      ],
+      "search_intent": "commercial",
+      "canonical_url": "https://trustxcare.in/guides/hotel-hospitality-bed-bug-prevention-sop",
+      "excerpt": "How hotels, boutique stays, and hostels catch bed bugs, kitchen cockroaches, and drain flies early during turnover checks before online guest reviews suffer.",
+      "word_count": 696,
+      "faq_count": 4,
+      "infographic": null,
+      "external_citations": [
+        {
+          "label": "FSSAI Schedule 4",
+          "url": "https://fssai.gov.in/",
+          "purpose": "Food-service and banquet kitchen hygiene requirements"
+        },
+        {
+          "label": "US EPA Bed Bug Guidance",
+          "url": "https://www.epa.gov/bedbugs",
+          "purpose": "Early inspection and laundering protocols"
+        }
+      ]
+    },
+    {
+      "id": "art-34",
+      "order": 6,
+      "file": "articles/34-pest-control-schools-colleges-daycares.md",
+      "title": "Pest Control for Schools, Colleges, and Daycare Centres: A Safety-First Plan",
+      "slug": "pest-control-schools-colleges-daycares",
+      "target_keyword": "pest control for schools India",
+      "secondary_keywords": [
+        "safe pest control daycare",
+        "school canteen pest management",
+        "campus hygiene IPM"
+      ],
+      "search_intent": "informational",
+      "canonical_url": "https://trustxcare.in/services/general-pest-control",
+      "excerpt": "How educational campuses maintain clean classrooms, canteens, hostels, and playgrounds using low-disruption IPM scheduled outside student hours.",
+      "word_count": 471,
+      "faq_count": 4,
+      "infographic": null,
+      "external_citations": [
+        {
+          "label": "NCVBDC Vector Control",
+          "url": "https://ncvbdc.mohfw.gov.in/",
+          "purpose": "School and community vector-control awareness"
+        }
+      ]
+    },
+    {
+      "id": "art-35",
+      "order": 7,
+      "file": "articles/35-pest-control-hospitals-clinics-healthcare.md",
+      "title": "Pest Management for Clinics and Healthcare Facilities: Hygiene Basics",
+      "slug": "pest-control-hospitals-clinics-healthcare",
+      "target_keyword": "pest control for clinics India",
+      "secondary_keywords": [
+        "hospital pest management IPM",
+        "low odour healthcare pest control",
+        "medical facility hygiene"
+      ],
+      "search_intent": "informational",
+      "canonical_url": "https://trustxcare.in/services/general-pest-control",
+      "excerpt": "Healthcare spaces cannot rely on heavy sprays near patients. Here is how clinics and nursing homes structure discreet, documented IPM programs.",
+      "word_count": 449,
+      "faq_count": 4,
+      "infographic": null,
+      "external_citations": [
+        {
+          "label": "MoHFW Official Portal",
+          "url": "https://www.mohfw.gov.in/",
+          "purpose": "Public health and facility sanitation guidance"
+        }
+      ]
+    }
+  ]
+}

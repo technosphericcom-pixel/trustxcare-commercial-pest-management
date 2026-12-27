@@ -1,0 +1,18 @@
+# TrustXcare Commercial & Institutional Pest Management Guides
+
+> Structured IPM playbooks for restaurants, cloud kitchens, offices, warehouses, hotels, schools, clinics, and RWA housing societies in India. (7 guides, 4,551 words).
+
+## Publisher
+- TrustXcare (formerly Natural Resource Pest Control, founded 2010)
+- Website: https://trustxcare.in
+- Master Library: https://github.com/technosphericcom-pixel/trustxcare-pest-control-guides
+- Area Served: Delhi, Gurugram, Noida, Greater Noida, Ghaziabad, Faridabad
+
+## Guides
+- [Why Restaurants and Cloud Kitchens Need Structured Pest Management](https://github.com/technosphericcom-pixel/trustxcare-commercial-pest-management/blob/main/articles/05-why-restaurants-need-fssai-pest-management.md) — Canonical: https://trustxcare.in/guides/commercial-fssai-pest-compliance — How eateries and cloud kitchens align daily housekeeping, vendor logbooks, and non-spray IPM practices with FSSAI Schedule 4 food-hygiene expectations.
+- [Pest Control for Offices and Commercial Buildings: A Facility Manager's Guide](https://github.com/technosphericcom-pixel/trustxcare-commercial-pest-management/blob/main/articles/06-pest-control-for-offices-and-commercial-buildings.md) — Canonical: https://trustxcare.in/blog/pest-control-for-offices — Offices rarely look messy, yet pantries, server rooms, raised floors, and basements hide pests that damage cabling and distract staff.
+- [Warehouse and Industrial Pest Management: Protecting Stock and Audits](https://github.com/technosphericcom-pixel/trustxcare-commercial-pest-management/blob/main/articles/07-warehouse-and-industrial-pest-management.md) — Canonical: https://trustxcare.in/blog/pest-control-for-warehouses — How logistics hubs, FMCG godowns, and manufacturing units combine structural exclusion, pallet spacing, bait-station mapping, and trend logs.
+- [Pest Management for Housing Societies: An RWA Committee Playbook](https://github.com/technosphericcom-pixel/trustxcare-commercial-pest-management/blob/main/articles/13-pest-management-for-housing-societies-rwa-guide.md) — Canonical: https://trustxcare.in/guides/society-rwa-pest-control-tender-checklist — Why treating only common corridors misses vertical infestation shafts — and how RWA committees evaluate annual vendors fairly using technical checklists.
+- [Pest Control for Hotels and Hospitality: A Practical Housekeeping SOP](https://github.com/technosphericcom-pixel/trustxcare-commercial-pest-management/blob/main/articles/17-pest-control-hotels-and-hospitality-sop.md) — Canonical: https://trustxcare.in/guides/hotel-hospitality-bed-bug-prevention-sop — How hotels, boutique stays, and hostels catch bed bugs, kitchen cockroaches, and drain flies early during turnover checks before online guest reviews suffer.
+- [Pest Control for Schools, Colleges, and Daycare Centres: A Safety-First Plan](https://github.com/technosphericcom-pixel/trustxcare-commercial-pest-management/blob/main/articles/34-pest-control-schools-colleges-daycares.md) — Canonical: https://trustxcare.in/services/general-pest-control — How educational campuses maintain clean classrooms, canteens, hostels, and playgrounds using low-disruption IPM scheduled outside student hours.
+- [Pest Management for Clinics and Healthcare Facilities: Hygiene Basics](https://github.com/technosphericcom-pixel/trustxcare-commercial-pest-management/blob/main/articles/35-pest-control-hospitals-clinics-healthcare.md) — Canonical: https://trustxcare.in/services/general-pest-control — Healthcare spaces cannot rely on heavy sprays near patients. Here is how clinics and nursing homes structure discreet, documented IPM programs.
